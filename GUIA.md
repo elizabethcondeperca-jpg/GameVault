@@ -30,12 +30,19 @@ python manage.py migrate
 
 Elegir **una** de las dos opciones:
 
-- **Opción A:** importar `bd_videojuegos.sql` en phpMyAdmin (seleccionar la base → *Importar*). Trae el usuario administrador `admin` / `admin1234`.
-- **Opción B:** cargar los datos con Django y crear el administrador:
+- **Opción A:** importar `bd_videojuegos.sql` en phpMyAdmin (seleccionar la base → *Importar*). Ya trae un usuario administrador.
+- **Opción B:** cargar los datos con Django:
   ```
   python manage.py loaddata datos_iniciales
-  python manage.py createsuperuser
   ```
+
+**Usuario administrador:** si se usó la opción B, o si se quiere un usuario propio, crearlo con:
+
+```
+python manage.py createsuperuser
+```
+
+Con ese usuario se entra al panel de la página y también al admin de Django: http://127.0.0.1:8000/admin/
 
 ## 4. Cargar las imágenes
 
