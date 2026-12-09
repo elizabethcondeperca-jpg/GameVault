@@ -1,0 +1,784 @@
+[
+  {
+    "model": "juegosApp.plataforma",
+    "pk": 1,
+    "fields": {
+      "nombre": "PlayStation 5",
+      "tipo": "sobremesa",
+      "fabricante": "Sony"
+    }
+  },
+  {
+    "model": "juegosApp.plataforma",
+    "pk": 2,
+    "fields": {
+      "nombre": "Xbox Series X",
+      "tipo": "sobremesa",
+      "fabricante": "Microsoft"
+    }
+  },
+  {
+    "model": "juegosApp.plataforma",
+    "pk": 3,
+    "fields": {
+      "nombre": "Nintendo Switch",
+      "tipo": "sobremesa",
+      "fabricante": "Nintendo"
+    }
+  },
+  {
+    "model": "juegosApp.plataforma",
+    "pk": 4,
+    "fields": {
+      "nombre": "PC (Windows)",
+      "tipo": "pc",
+      "fabricante": "Microsoft"
+    }
+  },
+  {
+    "model": "juegosApp.plataforma",
+    "pk": 5,
+    "fields": {
+      "nombre": "macOS",
+      "tipo": "pc",
+      "fabricante": "Apple"
+    }
+  },
+  {
+    "model": "juegosApp.plataforma",
+    "pk": 6,
+    "fields": {
+      "nombre": "Steam Deck",
+      "tipo": "portatil",
+      "fabricante": "Valve"
+    }
+  },
+  {
+    "model": "juegosApp.plataforma",
+    "pk": 7,
+    "fields": {
+      "nombre": "ROG Ally",
+      "tipo": "portatil",
+      "fabricante": "ASUS"
+    }
+  },
+  {
+    "model": "juegosApp.plataforma",
+    "pk": 8,
+    "fields": {
+      "nombre": "Nintendo Switch Lite",
+      "tipo": "portatil",
+      "fabricante": "Nintendo"
+    }
+  },
+  {
+    "model": "juegosApp.plataforma",
+    "pk": 9,
+    "fields": {
+      "nombre": "Android",
+      "tipo": "movil",
+      "fabricante": "Google"
+    }
+  },
+  {
+    "model": "juegosApp.plataforma",
+    "pk": 10,
+    "fields": {
+      "nombre": "iOS",
+      "tipo": "movil",
+      "fabricante": "Apple"
+    }
+  },
+  {
+    "model": "juegosApp.plataforma",
+    "pk": 11,
+    "fields": {
+      "nombre": "Meta Quest 3",
+      "tipo": "vr",
+      "fabricante": "Meta"
+    }
+  },
+  {
+    "model": "juegosApp.plataforma",
+    "pk": 12,
+    "fields": {
+      "nombre": "PlayStation VR2",
+      "tipo": "vr",
+      "fabricante": "Sony"
+    }
+  },
+  {
+    "model": "juegosApp.tienda",
+    "pk": 1,
+    "fields": {
+      "nombre": "Steam",
+      "modelo_acceso": "tienda",
+      "sitio_web": "https://store.steampowered.com"
+    }
+  },
+  {
+    "model": "juegosApp.tienda",
+    "pk": 2,
+    "fields": {
+      "nombre": "Epic Games Store",
+      "modelo_acceso": "tienda",
+      "sitio_web": "https://store.epicgames.com"
+    }
+  },
+  {
+    "model": "juegosApp.tienda",
+    "pk": 3,
+    "fields": {
+      "nombre": "GOG",
+      "modelo_acceso": "tienda",
+      "sitio_web": "https://www.gog.com"
+    }
+  },
+  {
+    "model": "juegosApp.tienda",
+    "pk": 4,
+    "fields": {
+      "nombre": "Battle.net",
+      "modelo_acceso": "tienda",
+      "sitio_web": "https://battle.net"
+    }
+  },
+  {
+    "model": "juegosApp.tienda",
+    "pk": 5,
+    "fields": {
+      "nombre": "PlayStation Store",
+      "modelo_acceso": "tienda",
+      "sitio_web": "https://store.playstation.com"
+    }
+  },
+  {
+    "model": "juegosApp.tienda",
+    "pk": 6,
+    "fields": {
+      "nombre": "Microsoft Store",
+      "modelo_acceso": "tienda",
+      "sitio_web": "https://www.xbox.com/games/store"
+    }
+  },
+  {
+    "model": "juegosApp.tienda",
+    "pk": 7,
+    "fields": {
+      "nombre": "Nintendo eShop",
+      "modelo_acceso": "tienda",
+      "sitio_web": "https://www.nintendo.com/store"
+    }
+  },
+  {
+    "model": "juegosApp.tienda",
+    "pk": 8,
+    "fields": {
+      "nombre": "Google Play Store",
+      "modelo_acceso": "tienda",
+      "sitio_web": "https://play.google.com"
+    }
+  },
+  {
+    "model": "juegosApp.tienda",
+    "pk": 9,
+    "fields": {
+      "nombre": "App Store",
+      "modelo_acceso": "tienda",
+      "sitio_web": "https://www.apple.com/app-store/"
+    }
+  },
+  {
+    "model": "juegosApp.tienda",
+    "pk": 10,
+    "fields": {
+      "nombre": "Xbox Game Pass",
+      "modelo_acceso": "suscripcion",
+      "sitio_web": "https://www.xbox.com/xbox-game-pass"
+    }
+  },
+  {
+    "model": "juegosApp.tienda",
+    "pk": 11,
+    "fields": {
+      "nombre": "PS Plus",
+      "modelo_acceso": "suscripcion",
+      "sitio_web": "https://www.playstation.com/ps-plus/"
+    }
+  },
+  {
+    "model": "juegosApp.tienda",
+    "pk": 12,
+    "fields": {
+      "nombre": "Nintendo Switch Online",
+      "modelo_acceso": "suscripcion",
+      "sitio_web": "https://www.nintendo.com/switch/online/"
+    }
+  },
+  {
+    "model": "juegosApp.tienda",
+    "pk": 13,
+    "fields": {
+      "nombre": "Apple Arcade",
+      "modelo_acceso": "suscripcion",
+      "sitio_web": "https://www.apple.com/apple-arcade/"
+    }
+  },
+  {
+    "model": "juegosApp.tienda",
+    "pk": 14,
+    "fields": {
+      "nombre": "Xbox Cloud Gaming",
+      "modelo_acceso": "nube",
+      "sitio_web": "https://www.xbox.com/play"
+    }
+  },
+  {
+    "model": "juegosApp.tienda",
+    "pk": 15,
+    "fields": {
+      "nombre": "NVIDIA GeForce NOW",
+      "modelo_acceso": "nube",
+      "sitio_web": "https://www.nvidia.com/geforce-now/"
+    }
+  },
+  {
+    "model": "juegosApp.tienda",
+    "pk": 16,
+    "fields": {
+      "nombre": "Amazon Luna",
+      "modelo_acceso": "nube",
+      "sitio_web": "https://luna.amazon.com"
+    }
+  },
+  {
+    "model": "juegosApp.videojuego",
+    "pk": 1,
+    "fields": {
+      "titulo": "Fortnite",
+      "descripcion": "Battle royale gratuito de 100 jugadores con construcción, temporadas y eventos en vivo.",
+      "desarrolladora": "Epic Games",
+      "genero": "shooter",
+      "anio_lanzamiento": 2017,
+      "precio": "0.00",
+      "disponibilidad": "multiplataforma",
+      "imagen": null,
+      "plataformas": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        9
+      ],
+      "tiendas": [
+        2,
+        5,
+        6,
+        7,
+        8,
+        14,
+        15
+      ]
+    }
+  },
+  {
+    "model": "juegosApp.videojuego",
+    "pk": 2,
+    "fields": {
+      "titulo": "Minecraft",
+      "descripcion": "Mundo abierto de bloques donde se explora, recolecta recursos y se construye sin límites.",
+      "desarrolladora": "Mojang Studios",
+      "genero": "sandbox",
+      "anio_lanzamiento": 2011,
+      "precio": "29.99",
+      "disponibilidad": "multiplataforma",
+      "imagen": null,
+      "plataformas": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        9,
+        10
+      ],
+      "tiendas": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    }
+  },
+  {
+    "model": "juegosApp.videojuego",
+    "pk": 3,
+    "fields": {
+      "titulo": "EA Sports FC 25",
+      "descripcion": "Simulador de fútbol con ligas licenciadas, modo carrera y Ultimate Team.",
+      "desarrolladora": "EA Vancouver",
+      "genero": "deportes",
+      "anio_lanzamiento": 2024,
+      "precio": "69.99",
+      "disponibilidad": "multiplataforma",
+      "imagen": null,
+      "plataformas": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "tiendas": [
+        1,
+        5,
+        6,
+        7
+      ]
+    }
+  },
+  {
+    "model": "juegosApp.videojuego",
+    "pk": 4,
+    "fields": {
+      "titulo": "Grand Theft Auto V",
+      "descripcion": "Tres protagonistas, una ciudad enorme y golpes criminales en Los Santos.",
+      "desarrolladora": "Rockstar North",
+      "genero": "accion",
+      "anio_lanzamiento": 2013,
+      "precio": "29.99",
+      "disponibilidad": "multiplataforma",
+      "imagen": null,
+      "plataformas": [
+        1,
+        2,
+        4
+      ],
+      "tiendas": [
+        1,
+        2,
+        5,
+        6,
+        10,
+        11
+      ]
+    }
+  },
+  {
+    "model": "juegosApp.videojuego",
+    "pk": 5,
+    "fields": {
+      "titulo": "Call of Duty: Black Ops 6",
+      "descripcion": "Shooter de los 90 con campaña de espionaje, multijugador y modo zombis.",
+      "desarrolladora": "Treyarch",
+      "genero": "shooter",
+      "anio_lanzamiento": 2024,
+      "precio": "69.99",
+      "disponibilidad": "multiplataforma",
+      "imagen": null,
+      "plataformas": [
+        1,
+        2,
+        4
+      ],
+      "tiendas": [
+        1,
+        4,
+        5,
+        6,
+        10,
+        14
+      ]
+    }
+  },
+  {
+    "model": "juegosApp.videojuego",
+    "pk": 6,
+    "fields": {
+      "titulo": "Elden Ring",
+      "descripcion": "RPG de acción en un mundo abierto oscuro creado junto a George R. R. Martin.",
+      "desarrolladora": "FromSoftware",
+      "genero": "rpg",
+      "anio_lanzamiento": 2022,
+      "precio": "59.99",
+      "disponibilidad": "multiplataforma",
+      "imagen": null,
+      "plataformas": [
+        1,
+        2,
+        4,
+        6
+      ],
+      "tiendas": [
+        1,
+        5,
+        6
+      ]
+    }
+  },
+  {
+    "model": "juegosApp.videojuego",
+    "pk": 7,
+    "fields": {
+      "titulo": "Stardew Valley",
+      "descripcion": "Hereda una granja, cultiva, pesca y haz amistad con los habitantes del pueblo.",
+      "desarrolladora": "ConcernedApe",
+      "genero": "sandbox",
+      "anio_lanzamiento": 2016,
+      "precio": "14.99",
+      "disponibilidad": "multiplataforma",
+      "imagen": null,
+      "plataformas": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        9,
+        10
+      ],
+      "tiendas": [
+        1,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    }
+  },
+  {
+    "model": "juegosApp.videojuego",
+    "pk": 8,
+    "fields": {
+      "titulo": "Hades",
+      "descripcion": "Roguelike de acción: escapa del inframundo griego una y otra vez.",
+      "desarrolladora": "Supergiant Games",
+      "genero": "accion",
+      "anio_lanzamiento": 2020,
+      "precio": "24.99",
+      "disponibilidad": "multiplataforma",
+      "imagen": null,
+      "plataformas": [
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "tiendas": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        10
+      ]
+    }
+  },
+  {
+    "model": "juegosApp.videojuego",
+    "pk": 9,
+    "fields": {
+      "titulo": "Genshin Impact",
+      "descripcion": "RPG de mundo abierto gratuito con personajes coleccionables y elementos.",
+      "desarrolladora": "HoYoverse",
+      "genero": "rpg",
+      "anio_lanzamiento": 2020,
+      "precio": "0.00",
+      "disponibilidad": "multiplataforma",
+      "imagen": null,
+      "plataformas": [
+        1,
+        4,
+        9,
+        10
+      ],
+      "tiendas": [
+        2,
+        5,
+        8,
+        9
+      ]
+    }
+  },
+  {
+    "model": "juegosApp.videojuego",
+    "pk": 10,
+    "fields": {
+      "titulo": "Among Us",
+      "descripcion": "Tripulantes cumplen tareas mientras impostores intentan sabotear la nave.",
+      "desarrolladora": "Innersloth",
+      "genero": "estrategia",
+      "anio_lanzamiento": 2018,
+      "precio": "4.99",
+      "disponibilidad": "multiplataforma",
+      "imagen": null,
+      "plataformas": [
+        1,
+        2,
+        3,
+        4,
+        9,
+        10
+      ],
+      "tiendas": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    }
+  },
+  {
+    "model": "juegosApp.videojuego",
+    "pk": 11,
+    "fields": {
+      "titulo": "Beat Saber",
+      "descripcion": "Ritmo en realidad virtual: corta bloques al compás de la música con sables de luz.",
+      "desarrolladora": "Beat Games",
+      "genero": "deportes",
+      "anio_lanzamiento": 2019,
+      "precio": "29.99",
+      "disponibilidad": "multiplataforma",
+      "imagen": null,
+      "plataformas": [
+        4,
+        11,
+        12
+      ],
+      "tiendas": [
+        1,
+        5
+      ]
+    }
+  },
+  {
+    "model": "juegosApp.videojuego",
+    "pk": 12,
+    "fields": {
+      "titulo": "God of War Ragnarök",
+      "descripcion": "Kratos y Atreus enfrentan el fin de los nueve reinos de la mitología nórdica.",
+      "desarrolladora": "Santa Monica Studio",
+      "genero": "accion",
+      "anio_lanzamiento": 2022,
+      "precio": "69.99",
+      "disponibilidad": "exclusivo_consola",
+      "imagen": null,
+      "plataformas": [
+        1,
+        4
+      ],
+      "tiendas": [
+        1,
+        2,
+        5
+      ]
+    }
+  },
+  {
+    "model": "juegosApp.videojuego",
+    "pk": 13,
+    "fields": {
+      "titulo": "Marvel's Spider-Man 2",
+      "descripcion": "Peter Parker y Miles Morales protegen Nueva York de Venom y Kraven.",
+      "desarrolladora": "Insomniac Games",
+      "genero": "accion",
+      "anio_lanzamiento": 2023,
+      "precio": "69.99",
+      "disponibilidad": "exclusivo_consola",
+      "imagen": null,
+      "plataformas": [
+        1,
+        4
+      ],
+      "tiendas": [
+        1,
+        2,
+        5
+      ]
+    }
+  },
+  {
+    "model": "juegosApp.videojuego",
+    "pk": 14,
+    "fields": {
+      "titulo": "Halo Infinite",
+      "descripcion": "El Jefe Maestro vuelve en una campaña semiabierta y multijugador gratuito.",
+      "desarrolladora": "343 Industries",
+      "genero": "shooter",
+      "anio_lanzamiento": 2021,
+      "precio": "59.99",
+      "disponibilidad": "exclusivo_consola",
+      "imagen": null,
+      "plataformas": [
+        2,
+        4
+      ],
+      "tiendas": [
+        1,
+        6,
+        10,
+        14
+      ]
+    }
+  },
+  {
+    "model": "juegosApp.videojuego",
+    "pk": 15,
+    "fields": {
+      "titulo": "Forza Horizon 5",
+      "descripcion": "Carreras en mundo abierto por los paisajes de México con cientos de autos.",
+      "desarrolladora": "Playground Games",
+      "genero": "deportes",
+      "anio_lanzamiento": 2021,
+      "precio": "59.99",
+      "disponibilidad": "exclusivo_consola",
+      "imagen": null,
+      "plataformas": [
+        2,
+        4
+      ],
+      "tiendas": [
+        1,
+        6,
+        10,
+        14
+      ]
+    }
+  },
+  {
+    "model": "juegosApp.videojuego",
+    "pk": 16,
+    "fields": {
+      "titulo": "Starfield",
+      "descripcion": "RPG espacial: explora más de mil planetas y forma tu propia tripulación.",
+      "desarrolladora": "Bethesda Game Studios",
+      "genero": "rpg",
+      "anio_lanzamiento": 2023,
+      "precio": "69.99",
+      "disponibilidad": "exclusivo_consola",
+      "imagen": null,
+      "plataformas": [
+        2,
+        4
+      ],
+      "tiendas": [
+        1,
+        6,
+        10,
+        14
+      ]
+    }
+  },
+  {
+    "model": "juegosApp.videojuego",
+    "pk": 17,
+    "fields": {
+      "titulo": "The Legend of Zelda: Tears of the Kingdom",
+      "descripcion": "Link explora Hyrule, el cielo y el subsuelo combinando objetos para crear inventos.",
+      "desarrolladora": "Nintendo EPD",
+      "genero": "aventura",
+      "anio_lanzamiento": 2023,
+      "precio": "69.99",
+      "disponibilidad": "exclusivo_total",
+      "imagen": null,
+      "plataformas": [
+        3
+      ],
+      "tiendas": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "juegosApp.videojuego",
+    "pk": 18,
+    "fields": {
+      "titulo": "Super Mario Bros. Wonder",
+      "descripcion": "Plataformas 2D donde las Flores Maravilla transforman cada nivel de forma inesperada.",
+      "desarrolladora": "Nintendo EPD",
+      "genero": "plataformas",
+      "anio_lanzamiento": 2023,
+      "precio": "59.99",
+      "disponibilidad": "exclusivo_total",
+      "imagen": null,
+      "plataformas": [
+        3
+      ],
+      "tiendas": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "juegosApp.videojuego",
+    "pk": 19,
+    "fields": {
+      "titulo": "Animal Crossing: New Horizons",
+      "descripcion": "Vida tranquila en una isla desierta que decoras y compartes con vecinos animales.",
+      "desarrolladora": "Nintendo EPD",
+      "genero": "sandbox",
+      "anio_lanzamiento": 2020,
+      "precio": "59.99",
+      "disponibilidad": "exclusivo_total",
+      "imagen": null,
+      "plataformas": [
+        3
+      ],
+      "tiendas": [
+        7,
+        12
+      ]
+    }
+  },
+  {
+    "model": "juegosApp.videojuego",
+    "pk": 20,
+    "fields": {
+      "titulo": "Astro Bot",
+      "descripcion": "Plataformas 3D que aprovecha el control DualSense para rescatar a tu tripulación.",
+      "desarrolladora": "Team Asobi",
+      "genero": "plataformas",
+      "anio_lanzamiento": 2024,
+      "precio": "59.99",
+      "disponibilidad": "exclusivo_total",
+      "imagen": null,
+      "plataformas": [
+        1
+      ],
+      "tiendas": [
+        5
+      ]
+    }
+  },
+  {
+    "model": "juegosApp.videojuego",
+    "pk": 21,
+    "fields": {
+      "titulo": "Grand Theft Auto VI",
+      "descripcion": "Jason y Lucía recorren el estado de Leonida y la moderna Vice City en el mundo abierto más grande de la saga.",
+      "desarrolladora": "Rockstar Games",
+      "genero": "accion",
+      "anio_lanzamiento": 2026,
+      "precio": "79.99",
+      "disponibilidad": "multiplataforma",
+      "imagen": null,
+      "plataformas": [
+        1,
+        2
+      ],
+      "tiendas": [
+        5,
+        6
+      ]
+    }
+  }
+]
